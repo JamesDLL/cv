@@ -33,7 +33,7 @@ h3{margin:0;font-size:1.1rem}
 .kicker{color:var(--muted);font-size:.95rem;margin:0}
 .lead{font-size:1.25rem;font-weight:600;margin:.4em 0}
 .hero{display:grid;grid-template-columns:1fr 220px;gap:40px;align-items:center}
-.avatar{width:220px;height:220px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:4.5rem;font-weight:800;border:2px solid var(--line)}
+.avatar{width:220px;height:220px;border-radius:50%;object-fit:cover;background:var(--accent-soft);border:2px solid var(--line)}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 10px}
 .btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
 .btn.primary{background:var(--accent);color:var(--on-accent)}
@@ -64,7 +64,7 @@ h3{margin:0;font-size:1.1rem}
 .contact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:32px}
 .contact .big{font-size:1.2rem;font-weight:700}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
-@media (max-width:720px){.hero{grid-template-columns:1fr}.avatar{width:120px;height:120px;font-size:2.4rem;order:-1}nav{gap:12px}}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.avatar{width:120px;height:120px;order:-1}nav{gap:12px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -98,7 +98,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
         </div>
         <p class="kicker">Praia Grande, São Paulo, Brazil · Available for remote roles, open to hybrid or relocation</p>
       </div>
-      <div class="avatar" role="img" aria-label="James Liddell monogram"><img src="./images/james.png" alt="James Douglas Liddell"</img></div>
+      <img class="avatar" src="images/james.png" alt="Photo of James Douglas Liddell" width="220" height="220">
     </div>
 
     <div class="stats">
