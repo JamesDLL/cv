@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>James Liddell — Software Developer, Cybersecurity &amp; Test Automation</title>
+<meta name="description" content="Software developer, cybersecurity manager and test automation specialist with 30+ years in banking, government and industrial systems. Remote from Praia Grande, São Paulo.">
+<meta name="theme-color" content="#f6f4fb">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="James Liddell — Software Developer, Cybersecurity &amp; Test Automation">
+<meta property="og:description" content="30+ years building software for banks, governments and industry. Selenium/Java automation, cybersecurity and SQL Server.">
+<style>
+:root{--bg:#f6f4fb;--surface:#fff;--ink:#1d1a2b;--muted:#5d5a70;--line:#ded9ee;--accent:#5b3fd0;--accent-soft:#ebe6fb;--on-accent:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#14121f;--surface:#1d1a2e;--ink:#eeebfa;--muted:#aaa6c4;--line:#322e4d;--accent:#a794ff;--accent-soft:#2a2547;--on-accent:#14121f}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--surface);padding:8px;z-index:20}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.logo{font-weight:800;text-decoration:none;background:var(--accent);color:var(--on-accent);border-radius:8px;padding:4px 10px}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--accent)}
+section{padding:56px 0}
+h1{font-size:clamp(2.4rem,6vw,3.8rem);line-height:1.05;margin:.2em 0}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:0 0 8px;line-height:1.2}
+h3{margin:0;font-size:1.1rem}
+.sub{color:var(--muted);margin:0 0 28px;max-width:62ch}
+.kicker{color:var(--muted);font-size:.95rem;margin:0}
+.lead{font-size:1.25rem;font-weight:600;margin:.4em 0}
+.hero{display:grid;grid-template-columns:1fr 220px;gap:40px;align-items:center}
+.avatar{width:220px;height:220px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:4.5rem;font-weight:800;border:2px solid var(--line)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:36px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:1.8rem;color:var(--accent);line-height:1.1}
+.stat span{color:var(--muted);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:10px 0 0;list-style:none}
+.chips li{background:var(--accent-soft);color:var(--ink);border-radius:999px;padding:3px 12px;font-size:.88rem}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:14px}
+.job .meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.job .co{color:var(--muted);margin:2px 0 0;font-style:italic}
+.job .date{color:var(--accent);font-weight:600;white-space:nowrap}
+.job ul{margin:12px 0 0;padding-left:20px}
+.job li{margin:4px 0}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.case p{color:var(--muted);margin:8px 0 0}
+.tag{display:inline-block;background:var(--accent);color:var(--on-accent);border-radius:6px;padding:0 8px;font-size:.8rem;font-weight:700;margin-bottom:8px}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.skill h3{font-size:1rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.edu{list-style:none;padding:0;margin:0}
+.edu li{padding:12px 0;border-bottom:1px solid var(--line)}
+.edu li:last-child{border:0}
+.edu span{display:block;color:var(--muted);font-size:.92rem}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:32px}
+.contact .big{font-size:1.2rem;font-weight:700}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.avatar{width:120px;height:120px;font-size:2.4rem;order:-1}nav{gap:12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="James Liddell, home">JL</a>
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="kicker">Software Developer · Cybersecurity · Test Automation · Remote</p>
+        <h1>James Liddell</h1>
+        <p class="lead">Software for banks, governments and industry — built to be secure and tested</p>
+        <p class="sub">Software developer, cybersecurity manager and test automation specialist with over 30 years of professional experience (and 40+ years programming) in banking, government and industrial systems. I served as Cybersecurity Single Point of Contact for North and South America, built a custom Selenium/Java test automation framework, and delivered software for the Central Bank of Brazil (BACEN), the California Department of Justice and casinos in Las Vegas. Native English speaker, fluent in Portuguese (Celpe-Bras certified). Currently studying AI models.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="#experience">See experience</a>
+        </div>
+        <p class="kicker">Praia Grande, São Paulo, Brazil · Available for remote roles, open to hybrid or relocation</p>
+      </div>
+      <div class="avatar" role="img" aria-label="James Liddell monogram">JL</div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>30+</b><span>years of professional experience in banking, government and industrial systems</span></div>
+      <div class="stat"><b>40+</b><span>years programming</span></div>
+      <div class="stat"><b>17</b><span>of the largest banks in Brazil served, including the Central Bank (BACEN)</span></div>
+      <div class="stat"><b>75%</b><span>less manual development time with a custom Selenium/Java framework</span></div>
+      <div class="stat"><b>3 years</b><span>as Cybersecurity SPOC for North and South America</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="clients">
+  <div class="wrap">
+    <h2>Organizations I've built for</h2>
+    <ul class="chips">
+      <li>Central Bank of Brazil (BACEN)</li>
+      <li>California Department of Justice</li>
+      <li>Sopra Steria</li>
+      <li>Cassiopae Brasil</li>
+      <li>DISOFT</li>
+      <li>Epic Solutions</li>
+      <li>NexLynk (casinos, Las Vegas)</li>
+      <li>Liddell Engineering</li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <p class="kicker">Experience</p>
+    <h2>Three decades of systems that had to work</h2>
+    <p class="sub">From casino security software to national banking regulation, with testing, version control and cybersecurity built in.</p>
+
+    <article class="job">
+      <div class="meta"><div><h3>Senior Software Developer &amp; Cybersecurity Manager</h3><p class="co">Liddell Engineering, LLC, Oceanside, California</p></div><span class="date">May 2021 – Nov 2026</span></div>
+      <ul>
+        <li>Developed customized statewide compliance reporting software for three water treatment plants.</li>
+        <li>Full responsibility for in-office server architecture, IT, testing, code validation and version control.</li>
+        <li>Managed cybersecurity for systems and data, office infrastructure, company equipment and access control.</li>
+        <li>Wrote user manuals and trained employees and end users on the customized systems.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Senior Automation Programmer &amp; Cybersecurity SPOC</h3><p class="co">Sopra Steria, São Paulo, Brazil</p></div><span class="date">Dec 2016 – May 2021</span></div>
+      <ul>
+        <li>Single Point of Contact for cybersecurity across North and South America (3 years).</li>
+        <li>Created and maintained an automated platform for executing test plans on projects in development; the custom Selenium/Java framework reduced manual development time by 75%.</li>
+        <li>Worked with Development, Configuration, DevOps and UAT teams to implement their processes.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Senior Software Engineer</h3><p class="co">Cassiopae Brasil, São Paulo, Brazil</p></div><span class="date">Jun 2013 – Dec 2016</span></div>
+      <ul>
+        <li>Responsible for project development and integration for the 17 largest banks in Brazil, including the Central Bank of Brazil (BACEN).</li>
+        <li>Held full autonomy over all development and production environments, ensuring product stability through code control, technical validation and process creation and implementation.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Senior Technical Validator, Software Configuration Manager &amp; Developer</h3><p class="co">DISOFT, São Paulo, Brazil</p></div><span class="date">May 2008 – Jun 2013</span></div>
+      <ul>
+        <li>Validated code from 30 junior developers and managed code configuration, validation, and merges.</li>
+        <li>Created bug tickets and troubleshot issues.</li>
+        <li>Implemented legal resolutions for the Central Bank of Brazil.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Private English Teacher</h3><p class="co">São Paulo, Brazil</p></div><span class="date">Jan 2002 – May 2008</span></div>
+      <ul><li>Taught English at companies including Google, Microsoft, Toyota, Peugeot, Alstom and Hines.</li></ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Software Engineer</h3><p class="co">Epic Solutions, San Diego, California</p></div><span class="date">Oct 1997 – Feb 2001</span></div>
+      <ul>
+        <li>Developed software for penitentiaries and courts for the California Department of Justice.</li>
+        <li>Created and implemented the initial version of the Megan's Law software, the first public sex offender registry software deployed statewide at California police stations.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Independent Developer</h3><p class="co">NexLynk, Inc., Las Vegas, Nevada</p></div><span class="date">Sep 1996 – Mar 1997</span></div>
+      <ul>
+        <li>Sole developer and architect of Centurion, the first blacklist software for casinos: it photographed everyone entering, matched faces against a database and alerted security.</li>
+        <li>Distributed worldwide and featured by the BBC, CBC and TLC's NextStep program.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="meta"><div><h3>Earlier roles</h3><p class="co">Las Vegas, Nevada · Irvine, California · Toronto, Canada</p></div><span class="date">1990 – 2001</span></div>
+      <ul>
+        <li>PC Programmer, Downey Savings, Irvine, CA (2001): Maintained personal credit and administrative software.</li>
+        <li>Independent Developer, Mike Wins Sports and Checkbook, Inc. (1995–1996): Developed sports betting software and a client loan portfolio system.</li>
+        <li>Technical Support Supervisor, Adagio Software (1995–1996): Supported Autorun task automation software for DOS and Windows.</li>
+        <li>Bonded Loans Officer, Laurentian Bank of Canada, and Bank Teller, TD Canada Trust (1990–1994).</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="wrap">
+    <p class="kicker">Highlights</p>
+    <h2>Work I'm known for</h2>
+    <p class="sub">Selected projects and recognition from my career.</p>
+    <div class="cases">
+      <div class="case"><span class="tag">Test automation</span><h3>Custom Selenium/Java framework</h3><p>Built and maintained an automated platform for executing test plans at Sopra Steria, reducing manual development time by 75%.</p></div>
+      <div class="case"><span class="tag">Cybersecurity</span><h3>SPOC for the Americas</h3><p>Single Point of Contact for cybersecurity across North and South America for 3 years.</p></div>
+      <div class="case"><span class="tag">Banking</span><h3>Integration for Brazil's 17 largest banks</h3><p>Development and integration for the country's largest banks, including the Central Bank of Brazil (BACEN), with full control of development and production environments.</p></div>
+      <div class="case"><span class="tag">Government</span><h3>Megan's Law software</h3><p>Created the initial version of the first statewide public sex offender registry software, deployed at California police stations.</p></div>
+      <div class="case"><span class="tag">Security</span><h3>Centurion</h3><p>The first casino blacklist software: it photographed entrants, matched faces against a database and alerted security. Featured by the BBC, CBC and TLC.</p></div>
+      <div class="case"><span class="tag">Awards</span><h3>Two international honors</h3><p><b>The American Eagle Award (2016)</b> for an online credit and debit card payment system. <b>Top of Business Brazil, International Award (2015)</b> for an online banking debit and credit system using barcode payment schedules.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="kicker">Skills</p>
+    <h2>What I use</h2>
+    <p class="sub">Core skills from decades of client and enterprise work.</p>
+    <div class="skillgrid">
+      <div class="skill"><h3>Cybersecurity &amp; infrastructure</h3><ul class="chips"><li>Cybersecurity SPOC</li><li>Windows Server</li><li>Active Directory</li><li>IIS</li><li>Remote access</li><li>AWS EC2</li><li>Windows 3.11 to 11</li><li>Networking</li></ul></div>
+      <div class="skill"><h3>Testing &amp; automation</h3><ul class="chips"><li>Selenium</li><li>Java</li><li>JavaScript</li><li>Custom frameworks</li><li>Manual &amp; automated testing</li><li>Jenkins</li><li>RESTful &amp; SOAP services</li></ul></div>
+      <div class="skill"><h3>Programming</h3><ul class="chips"><li>Visual Basic 6 (20+ years)</li><li>SQL</li><li>C#</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>XML</li></ul></div>
+      <div class="skill"><h3>Databases</h3><ul class="chips"><li>SQL Server (DBA)</li><li>Oracle</li><li>MySQL</li><li>SQLite</li><li>Sybase</li><li>ADO, DAO, RDO</li></ul></div>
+      <div class="skill"><h3>Tools &amp; practices</h3><ul class="chips"><li>SourceSafe</li><li>Jira</li><li>Confluence</li><li>GitHub</li><li>SVN</li><li>Code validation &amp; merging</li><li>Software architecture</li><li>Process creation</li><li>User training</li></ul></div>
+      <div class="skill"><h3>Human machine interfaces</h3><ul class="chips"><li>Rockwell PanelView 7</li><li>Rockwell Optix</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="background">
+  <div class="wrap">
+    <p class="kicker">Background</p>
+    <h2>Education &amp; languages</h2>
+    <div class="two">
+      <div>
+        <h3>Education &amp; training</h3>
+        <ul class="edu">
+          <li><b>Celpe-Bras, São Paulo</b><span>Portuguese Language Proficiency Examination</span></li>
+          <li><b>King's College London (online)</b><span>The Internet of Things</span></li>
+          <li><b>University of Reading (online)</b><span>Android Programming: Build Your First Mobile Game</span></li>
+          <li><b>The Open University (online)</b><span>Cyber Security 1</span></li>
+          <li><b>Green — Certified Microsoft Training, São Paulo</b><span>SQL Server 2008 (querying, implementing and maintaining databases), C# programming, .NET 2.0, ASP.NET 3.5, ADO.NET 3.5, Windows 7 Client Configuration</span></li>
+          <li><b>Woodsworth College, University of Toronto</b><span>History / Man in Society (equivalent to two years of university)</span></li>
+          <li><b>Georges Vanier Secondary School, Don Mills, Canada</b><span>SSGD Diploma with OSD University Prep (Honours)</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Languages</h3>
+        <ul class="edu">
+          <li><b>English</b><span>Native</span></li>
+          <li><b>Portuguese</b><span>Fluent, Celpe-Bras certified</span></li>
+        </ul>
+        <h3 style="margin-top:28px">Currently learning</h3>
+        <ul class="edu"><li><b>AI models</b><span>Ongoing study</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <p class="kicker">Contact</p>
+      <h2>Need a developer who has done it in banking, government and security?</h2>
+      <p class="sub">Tell me the role, the stack and the risk that matters. I'm available for remote roles and open to hybrid or relocation.</p>
+      <p class="big"><a href="mailto:jaydl@outlook.com">jaydl@outlook.com</a></p>
+      <p>Phone: <a href="tel:+5513997771876">+55 13 99777-1876</a><br>
+      Web: <a href="https://www.jamesdliddell.com">www.jamesdliddell.com</a><br>
+      Location: Praia Grande, São Paulo, Brazil</p>
+      <ul class="chips" aria-label="Open to">
+        <li>Software Developer</li><li>Cybersecurity</li><li>Test Automation</li><li>Remote</li><li>Hybrid</li><li>Relocation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 James Douglas Liddell · <a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>
